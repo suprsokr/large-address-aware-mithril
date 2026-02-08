@@ -1,0 +1,5 @@
+{
+  "name": "large-address-aware",
+  "description": "Enables the Large Address Aware flag in Wow.exe, allowing the client to use more than 2GB of RAM on 64-bit systems.",
+  "created_at": "2026-02-08T23:32:24Z"
+}
